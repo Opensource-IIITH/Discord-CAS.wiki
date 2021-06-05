@@ -1,3 +1,5 @@
+## Adding the bot
+
 1. Make a pull request to the server by ediing the `bot/server_config.ini` file
    as per your server requirements. (configurations are detailed below)
 
@@ -8,3 +10,35 @@
 [link](https://support.discord.com/hc/en-us/articles/214836687-Role-Management-101))
 
 1. One of the admins will then merge your pull request allowing the bot to work on your server.
+
+### Notes
+
+1. `.verify` might not work for server-admins. In that case, the role the bot
+   has should be higher than the role of the server admin.
+1. We recommend that you create a new channel (like #server-help) where all
+   your users can run the `.verify` command. 
+
+If at any point you face any difficulty, raise a new issue in this GitHub
+repository.
+
+## Configuration parameters
+
+The following configuration are possible through `bot/server_config.ini`:
+
+1. `setrealname`: set member nickname (post verification) equal to their real
+   name (obtained from CAS).
+1. `grantroles`: a comma-separated list of roles you'd like to assign to the
+   member post-verification. If the roles do not exist in the server, they'll
+   be created automatically.
+1. `serverid`: ID of the Discord server. See [Discord
+   FAQ](https://support.discord.com/hc/en-us/articles/206346498-Where-can-I-find-my-User-Server-Message-ID-).
+   (In Discord lingo, a server is known as a guild.)
+
+**Example usage:** 
+
+```
+[Chess Club]
+serverid=724827932778037370
+setrealname=yes
+grantroles=Verified,IIIT
+```
