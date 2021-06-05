@@ -1,5 +1,5 @@
 # Discord CAS Wiki
 
-For adding this bot to a IIIT Club Server: 
+[Adding the bot instance to a IIIT Club Server](https://github.com/Groverkss/Discord-CAS/wiki/Adding-Bot-to-a-IIIT-Club-Server)
 
-For hosting the bot on your own: 
+[Hosting for your organisation](https://github.com/Groverkss/Discord-CAS/wiki/Hosting-for-your-organisation)
