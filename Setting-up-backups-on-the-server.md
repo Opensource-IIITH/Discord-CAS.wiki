@@ -3,13 +3,12 @@ The backup strategy for the bot data is the same as for any MongoDB database. We
 ```bash
 #!/bin/bash
 
-# dumper.sh
-mongodump --db test --collection users --out output-location
+mongodump --db DB_NAME --collection users --out output-location
 ```
 
 Then, setup another laptop to have `ssh` access to the above location (using ssh-key password-less identification). Use the following script on this laptop:
 
-```
+```bash
 #!/bin/bash
 
 # CONFIGURAION START
