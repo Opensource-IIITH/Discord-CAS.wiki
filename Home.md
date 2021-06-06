@@ -6,6 +6,7 @@
 
 [Hosting for your organisation](https://github.com/Groverkss/Discord-CAS/wiki/Hosting-for-your-organisation)
 
-## Hosting information
+## Server information
 
-[Hosting history](https://github.com/Groverkss/Discord-CAS/wiki/Hosting-History)
+[Hosting history](https://github.com/Groverkss/Discord-CAS/wiki/Hosting-History)   
+[How to set up backups?](https://github.com/Groverkss/Discord-CAS/wiki/Setting-up-backups-on-the-server)
