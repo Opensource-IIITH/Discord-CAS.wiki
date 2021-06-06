@@ -21,6 +21,13 @@
 If at any point you face any difficulty, raise a new issue in this GitHub
 repository.
 
+### Regarding roles
+
+1. The bot will only be able to give the user the role A if the bot's topmost role is above role A.
+1. To change nickname for a user, the user's highest role should be lower than the bot's highest role.
+1. The bot should have read access to the channel to read `.verify` commands
+1. The bot should have write access to the channel to give feedback on verification (Success/Failure).
+
 ## Configuration parameters
 
 The following configuration are possible through `bot/server_config.ini`:
