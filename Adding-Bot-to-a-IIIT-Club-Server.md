@@ -11,7 +11,6 @@
 ### Notes
 
 1. `.verify` might not work for server-admins. That indicates your role setup does not follow the criterions below.
-1. We recommend that you create a new channel (like #server-help) where all your users can run the `.verify` command. 
 
 If at any point you face any difficulty, please raise a new issue in this GitHub
 repository.
