@@ -8,8 +8,6 @@
 1. **After** your PR is merged, navigate to the [this URL](https://discord.com/api/oauth2/authorize?client_id=843107899944861706&permissions=469764096&redirect_uri=https%3A%2F%2Fdiscord-cas.eastus.cloudapp.azure.com%2Fbot&response_type=code&scope=bot%20identify) to invite the bot and add it to your server. Note that you must have "Manage Server" permission on this server. (If you're new to Discord roles, read the FAQ:
 [link](https://support.discord.com/hc/en-us/articles/214836687-Role-Management-101))
 
-1. One of the admins will then merge your pull request allowing the bot to work on your server.
-
 ### Notes
 
 1. `.verify` might not work for server-admins. That indicates your role setup does not follow the criterions below.
