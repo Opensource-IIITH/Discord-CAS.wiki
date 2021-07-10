@@ -1,7 +1,7 @@
 ## Adding the bot
 
 1. Make a pull request to the server by editing the `bot/server_config.ini` file
-   per your server requirements. (configurations are detailed below)
+   per your server requirements. (configurations are available [here](https://github.com/Groverkss/Discord-CAS/wiki/Discord-Server-configuration-paramters))
 
 1. Create a new role for the bot, which satisfies the criteria given in the next section.
 
